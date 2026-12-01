@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-EligmaCalc-1.0";
 const contentToCache = [
-    "Build/1.5.loader.js",
-    "Build/1.5.framework.js",
-    "Build/1.5.data",
-    "Build/1.5.wasm",
+    "Build/1.6.loader.js",
+    "Build/1.6.framework.js",
+    "Build/1.6.data",
+    "Build/1.6.wasm",
     "TemplateData/style.css"
 
 ];
